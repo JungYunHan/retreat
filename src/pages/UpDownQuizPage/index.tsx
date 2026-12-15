@@ -15,7 +15,7 @@ import {
 import { ChangeEvent, useEffect, useState } from 'react'
 import { Modal } from '@/components/common/Modal.tsx'
 import { Button } from '@/components/common/Button.tsx'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router'
 
 const UpDownQuizPage = () => {
   const ANSWER_ONE = '날마다마음을같이하여성전에모이기를힘쓰고'

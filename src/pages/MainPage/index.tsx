@@ -12,7 +12,7 @@ import {
 import Worship from '@/assets/images/worship.png'
 import Community from '@/assets/images/community.png'
 import Mission from '@/assets/images/mission.png'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router'
 import { Button } from '@/components/common/Button.tsx'
 import { useState } from 'react'
 import { Modal } from '@/components/common/Modal.tsx'

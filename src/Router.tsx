@@ -2,7 +2,7 @@ import {
   createBrowserRouter,
   createRoutesFromElements,
   Route,
-} from 'react-router-dom'
+} from 'react-router'
 import MainPage from '@/pages/MainPage'
 import DefaultLayout from '@/layout/DefaultLayout.tsx'
 import QuizPage from '@/pages/QuizPage'

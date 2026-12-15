@@ -14,7 +14,7 @@ import {
 } from '@/pages/QuizPage/index.styled.ts'
 import { ChangeEvent, useEffect, useState } from 'react'
 import { columnMap, crosswordAnswers, rowMap } from '@/constants/crossword.ts'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router'
 import { Button } from '@/components/common/Button.tsx'
 import { Modal } from '@/components/common/Modal.tsx'
 

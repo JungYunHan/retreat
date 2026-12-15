@@ -8,7 +8,7 @@ import {
 } from '@/pages/VideoQuiz/VideoPage/index.styled'
 import VideoSource from '@/assets/videos/video-quiz.mp4'
 import { useEffect, useRef, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router'
 import { PlayIcon } from '@/assets/svgs'
 
 const VideoPage = () => {

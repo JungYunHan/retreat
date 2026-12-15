@@ -8,7 +8,7 @@ import {
 import { Button } from '@/components/common/Button.tsx'
 import { ChangeEvent, useState } from 'react'
 import { Modal } from '@/components/common/Modal.tsx'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router'
 
 const VideoQuestionOnePage = () => {
   const navigate = useNavigate()
